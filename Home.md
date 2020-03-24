@@ -6,7 +6,7 @@ Datan hakemisen jälkeen lisäsin uusia ominaisuuksia vaiheittain. Keskityin alu
 
 Vaihe 1: Datan hakeminen Vue-sovellukseen ja tallentaminen info-taulukkoon. Käytin Axios http-clientia. Axiosin käyttöön löytyi ohjeita Vuejs:n sivulta https://vuejs.org/v2/cookbook/using-axios-to-consume-apis.html. 
 
-Vaihe 2: Datan järjestämien html-sivulle. Käytin taulukon tr-tagia ja siinä direktiiviä v-for. Päätin ottaa taulukkoon datasta id:n, päivämäärän, sairaanhoitopiirin ja tartuntamaan. Nämä ovat datassa englanniksi. 
+Vaihe 2: Datan järjestämien html-sivulle. Käytin taulukon <tr>-tagia ja siinä direktiiviä v-for. Päätin ottaa datasta id:n, päivämäärän, sairaanhoitopiirin ja tartuntamaan. Nämä ovat datassa englanniksi. 
 
 Vaihe 3: Päivämäärän muokkaus. Taulukkoon tarvittiin vain vuosi, kuukausi ja päivä. Luultavasti päivä ja kuukausikin olisi riittänyt. Päivämäärän muokkaukseen löytyi ohjeita netistä. Huomionarvoista on, että kuukaudet alkavat nollasta. 
 
