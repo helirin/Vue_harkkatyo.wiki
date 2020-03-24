@@ -8,5 +8,7 @@ Vaihe 1: Datan hakeminen Vue-sovellukseen ja tallentaminen info-taulukkoon. Käy
 
 Vaihe 2: Datan järjestämien html-sivulle. Käytin taulukon `<tr>`-tagia ja siinä direktiiviä v-for. Päätin ottaa datasta id:n, päivämäärän, sairaanhoitopiirin ja tartuntamaan. Nämä ovat datassa englanniksi. 
 
-Vaihe 3: Päivämäärän muokkaus. Taulukkoon tarvittiin vain vuosi, kuukausi ja päivä. Luultavasti päivä ja kuukausikin olisi riittänyt. Päivämäärän muokkaukseen löytyi ohjeita netistä. Huomionarvoista on, että kuukaudet alkavat nollasta. 
+Vaihe 3: Päivämäärän muokkaus. Taulukkoon tarvittiin vain vuosi, kuukausi ja päivä. Luultavasti päivä ja kuukausikin olisi riittänyt. Päivämäärän filtteröintiin löytyi ohjeita netistä. Huomionarvoista on, että kuukaudet alkavat nollasta. 
+
+Vaihe 4: Datan kääntäminen. Dataa alkoi olla sen verran paljon, että halusin sen alkavan viimeisimmistä riveistä. Netistä löytyi erilaisia ohjeita. Päädyin yksinkertaiseen käskyyn ` this.info = response.data.confirmed.slice().reverse()` 
 
