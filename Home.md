@@ -20,7 +20,7 @@ Datan hakemisen jälkeen lisäsin uusia ominaisuuksia vaiheittain. Keskityin alu
 
 **Vaihe 8:** Sivulle tarvittiin joku kuva, esimerkiksi Suomen kartta, jossa on sairaanhoitopiirit. Löysin kuntaliiton sivuilta https://www.kuntaliitto.fi/sites/default/files/media/file/Ervat_Sairaanhoitopiirit2019.pdf kartan, jonka muokkasin kuvankäsittelyohjelmalla. Tarkoituksena oli, että kuvassa olisi interaktiivisuutta. Tein muokkaamaani kuvaan linkkejä Thinglink-sivustolla, mutta kuvan julkaiseminen olikin maksullista, joten en voinut käyttää sitä. Kuva jäi siis staattiseksi kuvaksi. 
 
-**Vaihe 9:** Recovered-data, valikko ja yläreunan kuva. Sivulle tarvittiin lisää sisältöä. Päätin listata myös recovered -datan, vaikka siihen ei ehkä tule enää uusia tietoja. Sivun yläreunaan halusin saada jonkun aiheeseen sopivan kuvan, jonka löysikin Pixabaystä. Leikkasin siitä kuvankäsittelyohjelmassa sopivan palan. Tein yläreunaan myös navigointilinkit.
+**Vaihe 9:** Recovered-data, valikko ja yläreunan kuva. Sivulle tarvittiin lisää sisältöä. Päätin listata myös recovered -datan, vaikka siihen ei ehkä tule enää uusia tietoja. Sivun yläreunaan halusin saada jonkun aiheeseen sopivan kuvan, jonka löysinkin Pixabaystä. Leikkasin siitä kuvankäsittelyohjelmassa sopivan palan. Tein yläreunaan myös navigointilinkit.
 
 **Vaihe 10:** CSS-tiedoston muokkausta ja linkit. Laiton sivun alareunaan linkkejä ja testasin sivun ulkonäköä erilaisilla CSS-asetuksilla. 
 
