@@ -24,7 +24,7 @@ Datan hakemisen jälkeen lisäsin uusia ominaisuuksia vaiheittain. Keskityin alu
 
 **Vaihe 10:** CSS-tiedoston muokkausta ja linkit. Laiton sivun alareunaan linkkejä ja testasin sivun ulkonäköä erilaisilla CSS-asetuksilla. 
 
-**Vaihe 11:** Viimeisimmät tartunnat. Halusin vielä tietää kuluvan päivän tartunnat. Tässäkin tapauksessa päädyin lasketaan ne mounted -funktion sisällä. Yritin kyllä monenlaisia ratkaisuja. Huomasin, että minun täytyy muuttaa päivämäärä ISO 8601 muotoon, koska haetussa datassa se oli siinä muodossa. Lisäksi huomasin, että voin ottaa vain päivämäärän alkuosan, koska mukana oli kellonaika. Se onnistui melko helposti `this.today= date.toISOString().slice(0,10);`. Olisinpa tiennyt sen jo vaiheessa 3.
+**Vaihe 11:** Viimeisimmät tartunnat. Halusin vielä tietää kuluvan päivän tartunnat. Tässäkin tapauksessa päädyin lasketaan ne mounted -funktion sisällä. Yritin kyllä monenlaisia muitakin ratkaisuja. Huomasin, että minun täytyy muuttaa päivämäärä ISO 8601 muotoon, koska haetussa datassa se oli siinä muodossa. Lisäksi huomasin, että voin ottaa vain päivämäärän alkuosan, koska mukana oli kellonaika. Se onnistui melko helposti `this.today= date.toISOString().slice(0,10);`. Olisinpa tiennyt sen jo vaiheessa 3.
 
 **Vaihe 12:** Sivun keskittäminen ja taustaväri. Halusin saada sivun keskelle ruutua ja se vaati jälleen netin tutkiskelua. Ohjeita luettuani, tajusin, että eihän sivua voi keskittää, jos sen leveyttä ei ole määritelty. CSS-koodissa lisäsin rivit `margin: 0 auto; width: 80%`;.  Taustaväriksi otin yläreunan kuvasta poimitun värin. 
 
