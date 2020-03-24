@@ -12,3 +12,11 @@ Vaihe 3: Päivämäärän muokkaus. Taulukkoon tarvittiin vain vuosi, kuukausi j
 
 Vaihe 4: Datan kääntäminen. Dataa alkoi olla sen verran paljon, että halusin sen alkavan viimeisimmistä riveistä. Netistä löytyi erilaisia ohjeita. Päädyin yksinkertaiseen käskyyn ` this.info = response.data.confirmed.slice().reverse()` 
 
+Vaihe 5: Otsikon ja tekstien lisääminen ja CSS-tiedoston tekeminen. Taulukon rivien alle tuli oranssit viivat. 
+
+Vaihe 6. Datamäärän rajaaminen. Datarivejä alkoi olla jo niin paljon, että niitä kaikkia ei välttämättä halua nähdä. `limitedInfo(){ return this.limit ? this.info.slice(0,this.limit) : this.info }`. LimitedInfo tulee oletuksena, taulukon alareunassa on nappula "näytä enemmän", josta saa näkyviin kaikki rivit. Kun sitä painetaan, nappula katoaa ja esiin tulee nappula "näytä vähemmän". 
+
+Vaihe 7. Taulukko antoi liian vähän informaatiota, halusin tietää sairaanhoitopiirien tartuntamäärät. Yritin ängetä lukumääriä laskevia funktioita Vue-sovelluksen methods-kohtaan, mutta sieltä en saanut niitä toimimaan. Päädyin laittamaan ne mounted() -funktion sisälle, jossa lukumäärät lasketaan siinä vaiheessa, kun data ladataan. 
+
+Vaihe 8.  
+
